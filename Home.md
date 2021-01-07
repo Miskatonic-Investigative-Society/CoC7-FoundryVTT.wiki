@@ -4,12 +4,12 @@ Welcome to the CoC7-FoundryVTT wiki!
 
 # Rolling dices.
 
-## Spend luck.
-## Push roll.
+## Spending luck.
+## Pushing roll.
 ## Earning experience.
 ## Advanced rolls.
-### Blind rolls.
-### Unknown difficulty rolls.
+### Blind GM rolls.
+### Blind difficulty rolls.
 
 # Character sheet.
 
