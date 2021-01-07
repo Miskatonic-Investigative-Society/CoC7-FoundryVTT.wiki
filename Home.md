@@ -24,4 +24,7 @@ To assign/create skills to a character you can :
 # Items.
 ## Skill.
 ## Setup.
+Setups are type of items that allow you to setup your character for your era and type of play.
+A setup consist of a skill list and optional characteristics creation method (roll or points).
+To setup the skill list, just drop skills from your item directory on the setup.
 ## Occupation.
